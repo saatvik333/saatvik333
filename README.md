@@ -21,9 +21,9 @@
 
 ### linux desktop
 
-- [**wayland-bongocat**](https://github.com/saatvik333/wayland-bongocat) `★ 498` · Bongocat for your desktop ₍^. .^₎
+- [**wayland-bongocat**](https://github.com/saatvik333/wayland-bongocat) `★ 497` · Bongocat for your desktop ₍^. .^₎
 - [**obscure-sddm-theme**](https://github.com/saatvik333/obscure-sddm-theme) `★ 46` · A minimal yet customizale sddm greeter theme
-- [**hyprland-dotfiles**](https://github.com/saatvik333/hyprland-dotfiles) `★ 281` · Yet another hyprland 🍚
+- [**hyprland-dotfiles**](https://github.com/saatvik333/hyprland-dotfiles) `★ 282` · Yet another hyprland 🍚
 - [**niri-dotfiles**](https://github.com/saatvik333/niri-dotfiles) `★ 242` · Biased niri wm 🍚
 - [**fp-840G5**](https://github.com/saatvik333/fp-840G5) · Experimental native Linux fingerprint support for HP EliteBook 840 G5 (138a:00ab): libfprint fixes, installer and hardware validation
 
