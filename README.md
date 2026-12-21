@@ -7,14 +7,14 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark), (max-width: 1119px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-dark.svg">
   <source media="(max-width: 767px), (max-width: 1119px)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-dark.svg">
-  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to bubble-level-android: Update hairline: README steps for starting from the sample" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
+  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to hba: Release 0.3.1" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
 </picture>
 
 [saatvik.me](https://saatvik.me) · [x/@saatvik333](https://x.com/saatvik333) · [mail](mailto:saatvik333sharma@gmail.com)
 
 ### ai & agents
 
-- [**hba**](https://github.com/saatvik333/hba) `★ 6` · Let coding agents use your real browser: your logins, their own tabs. A fast Rust CLI for Helium, Chrome and Brave, with DevTools and extension development from the shell
+- [**hba**](https://github.com/saatvik333/hba) `★ 6` · Let coding agents use your real Chromium browser (Helium, Chrome, Brave, Edge, Vivaldi, Opera): your logins, their own tabs, DevTools and extensions
 - [**hermes-skill-court**](https://github.com/saatvik333/hermes-skill-court) `★ 1` · Hermes Agent plugin: replays real tasks with and without each agent-written skill, scores the difference per model, and quarantines skills that make results worse
 - [**open-llm**](https://github.com/saatvik333/open-llm) `★ 1` · Open LLM: a free, open book from first principles to the 2026 frontier of language models (PDF, EPUB, web). Written with AI, source-checked against 422 references
 - [**ghostcaret**](https://github.com/saatvik333/ghostcaret) · Faint suggestions at your cursor in the apps you already use. Local model or your own key, no account, no telemetry. In development
@@ -24,7 +24,7 @@
 - [**wayland-bongocat**](https://github.com/saatvik333/wayland-bongocat) `★ 496` · Bongocat for your desktop ₍^. .^₎
 - [**obscure-sddm-theme**](https://github.com/saatvik333/obscure-sddm-theme) `★ 47` · A minimal yet customizale sddm greeter theme
 - [**hyprland-dotfiles**](https://github.com/saatvik333/hyprland-dotfiles) `★ 283` · Yet another hyprland 🍚
-- [**niri-dotfiles**](https://github.com/saatvik333/niri-dotfiles) `★ 245` · Biased niri wm 🍚
+- [**niri-dotfiles**](https://github.com/saatvik333/niri-dotfiles) `★ 246` · Biased niri wm 🍚
 - [**fp-840G5**](https://github.com/saatvik333/fp-840G5) · Experimental native Linux fingerprint support for HP EliteBook 840 G5 (138a:00ab): libfprint fixes, installer and hardware validation
 
 ### apps
@@ -37,10 +37,10 @@
 
 ### lately
 
+- `dec 21` [hba](https://github.com/saatvik333/hba) · Release 0.3.1
 - `nov 29` [bubble-level-android](https://github.com/saatvik333/bubble-level-android) · Update hairline: README steps for starting from the sample
 - `nov 29` [hairline](https://github.com/saatvik333/hairline) · README: complete steps for starting an app from the sample; name the…
 - `nov 29` [wayland-bongocat](https://github.com/saatvik333/wayland-bongocat) · docs(readme): square pastel badges
-- `nov 27` [hba](https://github.com/saatvik333/hba) · Group agent tabs in an hba tab group
 
 <p>
 <picture>
@@ -49,7 +49,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark), (max-width: 1119px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-medium-dark.svg">
   <source media="(max-width: 767px), (max-width: 1119px)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-medium-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-wide-dark.svg">
-  <img alt="Share of code in repos I pushed to in the last 12 months: Rust 32%, Python 30%, Java 10%, TypeScript 6%, C 6%, Dart 4%, JavaScript 2%. Builds with vite, android, wayland, svelte, cloudflare, docker, flutter, llama.cpp. Daily: arch, niri, neovim, ghostty, tmux, helium." src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-wide-light.svg" width="100%">
+  <img alt="Share of code in repos I pushed to in the last 12 months: Rust 33%, Python 30%, Java 10%, TypeScript 6%, C 6%, Dart 4%, JavaScript 2%. Builds with vite, android, wayland, svelte, cloudflare, docker, flutter, llama.cpp. Daily: arch, niri, neovim, ghostty, tmux, helium." src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-wide-light.svg" width="100%">
 </picture>
 </p>
 
