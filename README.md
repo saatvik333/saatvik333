@@ -7,14 +7,14 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark), (max-width: 1119px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-dark.svg">
   <source media="(max-width: 767px), (max-width: 1119px)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-dark.svg">
-  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to hba: Release 0.3.1" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
+  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to hba: Document hba ai in skill/SKILL.md" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
 </picture>
 
 [saatvik.me](https://saatvik.me) · [x/@saatvik333](https://x.com/saatvik333) · [mail](mailto:saatvik333sharma@gmail.com)
 
 ### ai & agents
 
-- [**hba**](https://github.com/saatvik333/hba) `★ 7` · Let coding agents use your real Chromium browser (Helium, Chrome, Brave, Edge, Vivaldi, Opera): your logins, their own tabs, DevTools and extensions
+- [**hba**](https://github.com/saatvik333/hba) `★ 8` · Let coding agents use your real Chromium browser (Helium, Chrome, Brave, Edge, Vivaldi, Opera): your logins, their own tabs, DevTools and extensions
 - [**hermes-skill-court**](https://github.com/saatvik333/hermes-skill-court) `★ 1` · Hermes Agent plugin: replays real tasks with and without each agent-written skill, scores the difference per model, and quarantines skills that make results worse
 - [**open-llm**](https://github.com/saatvik333/open-llm) `★ 1` · Open LLM: a free, open book from first principles to the 2026 frontier of language models (PDF, EPUB, web). Written with AI, source-checked against 422 references
 - [**ghostcaret**](https://github.com/saatvik333/ghostcaret) · Faint suggestions at your cursor in the apps you already use. Local model or your own key, no account, no telemetry. In development
@@ -37,7 +37,7 @@
 
 ### lately
 
-- `dec 21` [hba](https://github.com/saatvik333/hba) · Release 0.3.1
+- `dec 22` [hba](https://github.com/saatvik333/hba) · Document hba ai in skill/SKILL.md
 - `nov 29` [bubble-level-android](https://github.com/saatvik333/bubble-level-android) · Update hairline: README steps for starting from the sample
 - `nov 29` [hairline](https://github.com/saatvik333/hairline) · README: complete steps for starting an app from the sample; name the…
 - `nov 29` [wayland-bongocat](https://github.com/saatvik333/wayland-bongocat) · docs(readme): square pastel badges
