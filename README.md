@@ -14,7 +14,7 @@
 
 ### ai & agents
 
-- [**hba**](https://github.com/saatvik333/hba) `★ 8` · Let coding agents use your real Chromium browser (Helium, Chrome, Brave, Edge, Vivaldi, Opera): your logins, their own tabs, DevTools and extensions
+- [**hba**](https://github.com/saatvik333/hba) `★ 9` · Let coding agents use your real Chromium browser (Helium, Chrome, Brave, Edge, Vivaldi, Opera): your logins, their own tabs, DevTools and extensions
 - [**hermes-skill-court**](https://github.com/saatvik333/hermes-skill-court) `★ 1` · Hermes Agent plugin: replays real tasks with and without each agent-written skill, scores the difference per model, and quarantines skills that make results worse
 - [**open-llm**](https://github.com/saatvik333/open-llm) `★ 1` · Open LLM: a free, open book from first principles to the 2026 frontier of language models (PDF, EPUB, web). Written with AI, source-checked against 422 references
 - [**ghostcaret**](https://github.com/saatvik333/ghostcaret) · Faint suggestions at your cursor in the apps you already use. Local model or your own key, no account, no telemetry. In development
