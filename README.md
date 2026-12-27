@@ -7,7 +7,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark), (max-width: 1119px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-dark.svg">
   <source media="(max-width: 767px), (max-width: 1119px)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-dark.svg">
-  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to hba: Document hba ai in skill/SKILL.md" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
+  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to hba: Add multi-window support, live target fix, and niri window mapping" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
 </picture>
 
 [saatvik.me](https://saatvik.me) · [x/@saatvik333](https://x.com/saatvik333) · [mail](mailto:saatvik333sharma@gmail.com)
@@ -24,7 +24,7 @@
 - [**wayland-bongocat**](https://github.com/saatvik333/wayland-bongocat) `★ 497` · Bongocat for your desktop ₍^. .^₎
 - [**obscure-sddm-theme**](https://github.com/saatvik333/obscure-sddm-theme) `★ 48` · A minimal yet customizale sddm greeter theme
 - [**hyprland-dotfiles**](https://github.com/saatvik333/hyprland-dotfiles) `★ 283` · Yet another hyprland 🍚
-- [**niri-dotfiles**](https://github.com/saatvik333/niri-dotfiles) `★ 247` · Biased niri wm 🍚
+- [**niri-dotfiles**](https://github.com/saatvik333/niri-dotfiles) `★ 246` · Biased niri wm 🍚
 - [**fp-840G5**](https://github.com/saatvik333/fp-840G5) · Experimental native Linux fingerprint support for HP EliteBook 840 G5 (138a:00ab): libfprint fixes, installer and hardware validation
 
 ### apps
@@ -37,7 +37,7 @@
 
 ### lately
 
-- `dec 22` [hba](https://github.com/saatvik333/hba) · Document hba ai in skill/SKILL.md
+- `dec 27` [hba](https://github.com/saatvik333/hba) · Add multi-window support, live target fix, and niri window mapping
 - `nov 29` [bubble-level-android](https://github.com/saatvik333/bubble-level-android) · Update hairline: README steps for starting from the sample
 - `nov 29` [hairline](https://github.com/saatvik333/hairline) · README: complete steps for starting an app from the sample; name the…
 - `nov 29` [wayland-bongocat](https://github.com/saatvik333/wayland-bongocat) · docs(readme): square pastel badges
@@ -49,7 +49,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark), (max-width: 1119px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-medium-dark.svg">
   <source media="(max-width: 767px), (max-width: 1119px)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-medium-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-wide-dark.svg">
-  <img alt="Share of code in repos I pushed to in the last 12 months: Rust 33%, Python 30%, Java 10%, TypeScript 6%, C 6%, Dart 4%, JavaScript 2%. Builds with vite, android, wayland, svelte, cloudflare, docker, flutter, llama.cpp. Daily: arch, niri, neovim, ghostty, tmux, helium." src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-wide-light.svg" width="100%">
+  <img alt="Share of code in repos I pushed to in the last 12 months: Rust 34%, Python 30%, Java 9%, TypeScript 6%, C 6%, Dart 4%, JavaScript 2%. Builds with vite, android, wayland, svelte, cloudflare, docker, flutter, llama.cpp. Daily: arch, niri, neovim, ghostty, tmux, helium." src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/stack-wide-light.svg" width="100%">
 </picture>
 </p>
 
