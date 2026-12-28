@@ -7,7 +7,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark), (max-width: 1119px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-dark.svg">
   <source media="(max-width: 767px), (max-width: 1119px)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-medium-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-dark.svg">
-  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to hba: Add multi-window support, live target fix, and niri window mapping" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
+  <img alt="Terminal: Saatvik Sharma, tools for coding agents &amp; the linux desktop. Latest commit to hba: feat(live): add live wait subcommand and reject numeric delay with condition flags" src="https://raw.githubusercontent.com/saatvik333/saatvik333/cards/hero-wide-light.svg" width="100%">
 </picture>
 
 [saatvik.me](https://saatvik.me) · [x/@saatvik333](https://x.com/saatvik333) · [mail](mailto:saatvik333sharma@gmail.com)
@@ -37,7 +37,7 @@
 
 ### lately
 
-- `dec 27` [hba](https://github.com/saatvik333/hba) · Add multi-window support, live target fix, and niri window mapping
+- `dec 28` [hba](https://github.com/saatvik333/hba) · feat(live): add live wait subcommand and reject numeric delay with…
 - `nov 29` [bubble-level-android](https://github.com/saatvik333/bubble-level-android) · Update hairline: README steps for starting from the sample
 - `nov 29` [hairline](https://github.com/saatvik333/hairline) · README: complete steps for starting an app from the sample; name the…
 - `nov 29` [wayland-bongocat](https://github.com/saatvik333/wayland-bongocat) · docs(readme): square pastel badges
