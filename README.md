@@ -21,7 +21,7 @@
 
 ### linux desktop
 
-- [**wayland-bongocat**](https://github.com/saatvik333/wayland-bongocat) `★ 498` · Bongocat for your desktop ₍^. .^₎
+- [**wayland-bongocat**](https://github.com/saatvik333/wayland-bongocat) `★ 499` · Bongocat for your desktop ₍^. .^₎
 - [**obscure-sddm-theme**](https://github.com/saatvik333/obscure-sddm-theme) `★ 48` · A minimal yet customizale sddm greeter theme
 - [**hyprland-dotfiles**](https://github.com/saatvik333/hyprland-dotfiles) `★ 283` · Yet another hyprland 🍚
 - [**niri-dotfiles**](https://github.com/saatvik333/niri-dotfiles) `★ 248` · Biased niri wm 🍚
